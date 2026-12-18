@@ -1,7 +1,7 @@
  Dwayne A Bulls
 ### Aspiring Cloud Engineer | IT & Technical Support | CompTIA Security+ Certified
 
-I'm an IT and cloud technology professional in training with over 25 years of experience in electronics, manufacturing maintenance, technical troubleshooting, and problem-solving.
+I'm an IT and cloud technology professional  with 5 years of experience in technical troubleshooting, and problem-solving.
 
 I'm pivoting into cloud engineering, IT infrastructure, and cybersecurity by building hands-on projects using AWS, Terraform, Linux, Docker, Jenkins, Kubernetes, and other industry tools.
 
