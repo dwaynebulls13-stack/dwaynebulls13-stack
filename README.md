@@ -1,5 +1,5 @@
  Dwayne A Bulls
-### Aspiring Cloud Engineer | IT & Technical Support | CompTIA Security+ Certified
+###  Cloud Engineer  | CompTIA Security+ Certified
 
 I'm an IT and cloud technology professional  with 5 years of experience in technical troubleshooting, and problem-solving.
 
